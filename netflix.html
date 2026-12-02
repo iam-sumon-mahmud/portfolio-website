@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+
+        body{
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        .logo{
+            font-size: 30px;
+            color: red;
+            font-weight: bolder;
+        }
+
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav li{
+            list-style: none;
+        }
+
+        .hero_section{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin-bottom: 30px;
+            flex-direction: column;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./banner.jfif);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .hero_section h1{
+            margin: 0px 120px;
+            font-size: 70px;
+            text-align: center;
+            color: white;
+            
+        }
+
+        .hero_section p{
+            margin: 30px 120px;
+            text-align: center;
+            font-size: 20px;
+            color: white;
+        }
+
+        .hero_section input[type=search]{
+            border: none;
+            border-radius: 15px;
+            padding: 12px;
+            background-color: #f2f2ff;
+            font-size: 20px;
+        }
+
+        .btn{
+            border: none;
+            border-radius: 10px;
+            padding: 9px 12px;
+            background-color: red;
+            color: white;
+            font-weight: 600;
+            font-size: 19px;
+        }
+
+        .get_started{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+           
+        }
+
+      .trending_section {
+        display: grid;
+        gap: 40px;
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .trending_section img{
+        border-radius: 25px;
+      }
+    </style>
+    <link rel="stylesheet" href="owlcarousel/owl.carousel.min.css" />
+    <link rel="stylesheet" href="owlcarousel/owl.theme.default.min.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">NetFlux</div>
+
+      <ul>
+        <li><button class="btn">Sign In</button></li>
+      </ul>
+    </nav>
+
+    <section class="hero_section">
+      <div class="hero_title">
+        <h1>Unlimited movies, TV shows, and more</h1>
+        <p><strong>Starts at USD 2.99. Cancel anytime.</strong></p>
+        <p>
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+      </div>
+
+      <div class="get_started">
+        <input type="search" placeholder="Email Address " />
+        <button class="btn">Get Started <span>></span></button>
+      </div>
+    </section>
+
+    <center>
+        <h2>
+            <font size="6">
+                Trending Movies
+            </font>
+        </h2>
+    </center>
+    <div class="trending_section">
+      <div class="trending_title">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHme8jZFcimq2tuQ0T8VS5KT3Q9WQEM_WnV8IcuK-EYQ&s=10"
+          width="100%"
+          alt=""
+        />
+      </div>
+      <div class="trending_title">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTciuUxrAj3pi4C20w59teITXhVa0ImEWDxOZUcH9Xm7A&s=10"
+          width="100%"
+          alt=""
+        />
+      </div>
+      <div class="trending_title">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2VyHfzLd2cxLE20XAQ-KYcvXu1gdJT9NkNi3FOnk0OQ&s=10"
+          width="100%"
+          alt=""
+        />
+      </div>
+      <div class="trending_title">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDd1-Kvqp4LsjKC9vGNDCtlFL1mmc03-899f0IasiAew&s=10"
+          width="100%"
+          alt=""
+        />
+      </div>
+      <div class="trending_title">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBfp-mKOG_AHc8fg8IBPj61fPloeCjr2aVzd4e2jK0uQ&s=10"
+          width="100%"
+          alt=""
+        />
+      </div>
+    </div>
+
+    <script src="jquery.min.js"></script>
+    <script src="owlcarousel/owl.carousel.min.js"></script>
+  </body>
+</html>
